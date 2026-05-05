@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Медичні візити</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-stethoscope"></i>
+                <h1>Медичні Візити</h1>
+            </div>
+            <button id="auth-btn" class="btn btn-primary">Вхід</button>
+        </header>
+
+        <aside class="filters-section" style="display: block; float: left; width: 280px; margin-right: 20px;">
+            <div class="filters" style="position: sticky; top: 80px;">
+            <div class="filter-group">
+                <input type="text" id="search-input" placeholder="Пошук за назвою або описом...">
+            </div>
+            <div class="filter-group">
+                <select id="status-filter">
+                <option value="">Всі статуси</option>
+                <option value="open">Open</option>
+                <option value="done">Done</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <select id="urgency-filter">
+                <option value="">Всі пріоритети</option>
+                <option value="high">High</option>
+                <option value="normal">Normal</option>
+                <option value="low">Low</option>
+                </select>
+            </div>
+            <button id="clear-filters" class="btn btn-secondary">Очистити</button>
+            </div>
+        </aside>
+
+        <main class="visits-container">
+            <div id="visits-list" class="visits-list"></div>
+            <div id="empty" class="empty-state">
+                <i class="fas fa-clipboard-list"></i>
+                <h3>No items have been added</h3>
+                <p>Натисніть "Створити візит", щоб додати перший запис</p>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/js/script.js"></script>
+</body>
+</html>
